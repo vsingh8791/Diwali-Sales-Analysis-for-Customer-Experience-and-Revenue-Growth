@@ -1,0 +1,2 @@
+# Diwali-Sales-Analysis-for-Customer-Experience-and-Revenue-Growth
+Conducted detailed EDA on Diwali sales using Python libraries to uncover trends and customer insights. Analyzed demographics and purchasing behaviors to guide targeted marketing. Visualized sales performance by region and product, enabling optimized inventory and promotions. Delivered actionable reports enhancing festive season revenue growth.
